@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Want to Know You</title>
+<meta name="claude:search" content="Website for I Want to Know You, a couples question app for iPhone. A visitor moves a candle through the dark to uncover questions, takes a five-question test on how well they know their partner, draws cards from 13 decks, slides a before-and-after rating that changes two candle flames, sends one question to a partner as a link or Story image, and sees how the app works and what it costs. Dark aubergine and plum night scenes that turn to a cream dawn. Also: landing page, couples question game, conversation cards.">
+<meta name="description" content="There's always more to know about the one you love. A couples question app for iPhone, coming February 2027.">
+<link rel="canonical" href="https://iwanttoknowyou.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://iwanttoknowyou.com/">
+<meta property="og:title" content="I Want to Know You">
+<meta property="og:description" content="You only think you know them. Draw a card and find out.">
+<meta property="og:image" content="https://iwanttoknowyou.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1218">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* One night, start to finish: evening aubergine, plum, midnight, then a cream dawn. Same palette in every theme. */
+:root{color-scheme:dark;--night:#1c1218;--plum:#5b2338;--gold:#f2b35e;--rose:#a8505a;--wine:#8c3553;--cream:#faf1ea;--ink:#3a1f2b;--text:#f3e7dc;--soft:#c4b1a8;--line:#3e2b36;--serif:"DM Serif Display",Georgia,"Times New Roman",serif;--sans:Figtree,system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--night);color:var(--text);font:17px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,64px)}
+button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.in{width:min(1180px,100% - 40px);margin-inline:auto}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:28px;background:var(--gold);color:#2a1820;font-weight:700;text-decoration:none;transition:transform .15s}
+.b:active{transform:scale(.97)}.b.g{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px rgba(243,231,220,.4)}
+.lead{color:var(--soft);font-size:19px;max-width:34em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="60 60 392 392"><g transform="translate(205 272) rotate(-18)"><rect x="-112.5" y="-150" width="225" height="300" rx="34" fill="var(--back,#a8505a)"/></g><g transform="translate(292 250) rotate(9)"><rect x="-120" y="-160" width="240" height="320" rx="34" fill="var(--front,#f2b35e)"/><g transform="scale(1.25)"><path d="M-30 -48C-34 -96 36 -104 40 -56C43 -24 6 -18 0 14L-1 26" fill="none" stroke="var(--q,#1c1218)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 44C-12 50-13 64-2 70C9 75 16 66 12 54C10 47 5 43 0 44Z" fill="var(--q,#1c1218)"/></g></g></symbol>
+</defs></svg>
+
+<style>
+#nav{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+#nav.s{background:rgba(28,18,24,.94)}
+#nav .in{display:flex;align-items:center;gap:26px;height:68px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--serif);font-size:21px;text-decoration:none;margin-right:auto;white-space:nowrap}.brand svg{width:40px;height:40px;flex:none}.brand i{color:var(--gold)}
+#nav a.l{text-decoration:none;font-weight:600;font-size:16px;padding:10px 0}#nav a.l:hover{color:var(--gold)}
+#snd{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(243,231,220,.35);background:none;display:grid;place-items:center;flex:none;padding:0}#snd[aria-pressed=true]{background:var(--gold);color:#2a1820;border-color:var(--gold)}
+#snd[aria-pressed=false] .w{display:none}
+#nav .b{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
+#nav .sm{display:none}
+@media(max-width:860px){#nav a.l{display:none}#nav .in{gap:10px}}
+@media(max-width:480px){.brand{font-size:17px}.brand svg{width:34px;height:34px}#nav .b{padding:6px 14px;font-size:15px}#nav .xs{display:none}#nav .sm{display:inline}}@media(max-width:400px){#snd{display:none}}
+</style>
+<header id="nav"><div class="in">
+<a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a>
+<a class="l" href="#test">Take the test</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a>
+<button id="snd" aria-pressed="false" aria-label="Candle sound" title="Candle sound"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="w" d="M16 9a4.500 4.500 0 0 1 0 6M18.800 6.500a8 8 0 0 1 0 11"/></svg></button>
+<a class="b" href="#join"><span class="xs">Get early access</span><span class="sm">Early access</span></a>
+</div></header>
+
+<main id="top">
+<style>
+#hero{position:relative;min-height:max(660px,100svh);overflow:hidden;touch-action:pan-y;--x:72%;--y:52%;--r:330px;background:#150d12}
+#glow{position:absolute;left:0;top:0;width:1500px;height:1500px;margin:-750px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,94,.34),rgba(168,80,90,.2) 22%,rgba(91,35,56,.16) 42%,transparent 68%);pointer-events:none;will-change:transform}
+#field{position:absolute;inset:0;-webkit-mask-image:radial-gradient(circle var(--r) at var(--x) var(--y),#000 25%,rgba(0,0,0,.6) 58%,rgba(0,0,0,.045) 100%);mask-image:radial-gradient(circle var(--r) at var(--x) var(--y),#000 25%,rgba(0,0,0,.6) 58%,rgba(0,0,0,.045) 100%)}
+#field button{position:absolute;padding:6px;border:0;background:none;text-align:left;font-family:var(--serif);line-height:1.15;color:#f0d2a6;transition:color .2s}
+#field button:hover{color:#fff}
+.candle{position:absolute;left:0;top:0;width:0;height:0;pointer-events:none;will-change:transform}
+.candle canvas{position:absolute;width:200px;height:260px;left:-100px;top:-218px}
+.wax{position:absolute;left:-29px;top:26px;width:58px;height:190px;border-radius:14px 14px 0 0/9px 9px 0 0;background:linear-gradient(180deg,#ffe3ae,#eeb877 12%,#c17a5c 40%,#6d3145 72%,transparent);}
+.wax::before{content:"";position:absolute;inset:0 0 auto;height:15px;border-radius:50%;background:radial-gradient(ellipse,#fff3d2,#f7cf8c 70%)}
+.wax::after{content:"";position:absolute;left:27px;top:-9px;width:4px;height:17px;border-radius:2px;background:#3a1f2b}
+#hero .copy{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:inherit;padding:96px 0 72px;pointer-events:none}
+#hero .box{width:min(610px,56%);display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+#hero h1{font-size:clamp(44px,6.2vw,84px);line-height:1}
+#hero a{pointer-events:auto}.row{display:flex;flex-wrap:wrap;gap:12px}
+#hint{position:absolute;right:max(20px,calc(50% - 590px));bottom:24px;color:var(--soft);font-size:16px;pointer-events:none}
+@media(max-width:760px){#hero{--r:215px;min-height:max(800px,100svh)}#hero .copy{justify-content:flex-start;padding-top:92px}#hero .box{width:100%;gap:18px}#hero h1{font-size:clamp(39px,11vw,56px)}#hero .lead{font-size:17px}#hint{left:20px;right:20px;text-align:center;bottom:16px}.candle.h{scale:.8}}
+</style>
+<section id="hero" aria-label="Introduction">
+<div id="glow"></div><div id="field" aria-hidden="true"></div>
+<div class="candle h" id="hc"><div class="wax"></div><canvas id="hf"></canvas></div>
+<div class="in copy"><div class="box" id="hbox">
+<h1>There's always more to know about the one you love.</h1>
+<p class="lead" style="color:#e3d2c7">A question app for couples. Draw a card, answer it out loud, and go deeper when it's worth it. On iPhone, February 2027.</p>
+<div class="row"><a class="b" href="#test">How well do you know them?</a><a class="b g" href="#play">Draw a card</a></div>
+</div></div>
+<p id="hint">Move the light. Tap a question to open it.</p>
+</section>
+
+<style>
+#test,#play{overflow-x:clip}
+#test{padding:clamp(72px,10vw,140px) 0;background:linear-gradient(#150d12,var(--night) 140px)}
+#test .in{display:grid;grid-template-columns:1fr minmax(0,470px);gap:clamp(32px,6vw,90px);align-items:center}
+#test .t{display:grid;gap:22px}
+.tc{position:relative;background:var(--cream);color:var(--ink);border-radius:28px;padding:30px;min-height:430px;display:flex;flex-direction:column;gap:18px;transform:rotate(1.5deg)}
+#test .wrap{position:relative;z-index:0}#test .wrap::before{content:"";position:absolute;inset:0;border-radius:28px;background:var(--rose);z-index:-1;transform:rotate(-4deg)}
+.dots{display:flex;gap:8px}.dots i{height:6px;flex:1;border-radius:3px;background:#e3cfc4}.dots i.k{background:var(--plum)}.dots i.u{background:var(--gold)}
+.tc h3{font-size:clamp(30px,3.4vw,38px);line-height:1.12}.tc .q2{color:#6b4a56}
+.tc .bt{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}.tc .b{padding:10px 14px}.tc .b.p{background:var(--plum);color:#fff}.tc .b.o{background:none;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}
+.tc ul{margin:0;padding:0;list-style:none}.tc li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 0;border-top:1px solid #e3cfc4;font-size:16px;line-height:1.35}.tc li button{flex:none;min-height:44px;border:0;background:none;color:var(--plum);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:860px){#test .in{grid-template-columns:1fr}.tc{padding:26px 22px}}
+</style>
+<section id="test"><div class="in">
+<div class="t"><h2>You only think you know them.</h2><p class="lead">Five questions. Picture the person you love, and be honest: could you answer for them right now, without guessing?</p></div>
+<div class="wrap"><div class="tc" id="tc" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+#play{padding:clamp(72px,9vw,120px) 0 clamp(80px,10vw,140px);background:var(--plum);position:relative}
+#play .top{display:grid;gap:16px;justify-items:center;text-align:center;margin-bottom:30px}#play .lead{color:#e3cfc8}
+#chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:920px;margin:0 auto 36px;padding:0;border:0}
+#chips button{min-height:44px;padding:6px 16px;border-radius:22px;border:1.5px solid rgba(243,231,220,.35);background:none;font-weight:600;font-size:16px;white-space:nowrap}
+#chips button[aria-pressed=true]{background:var(--text);color:var(--night);border-color:var(--text)}
+#table{position:relative;width:min(440px,100%);height:520px;margin:auto;perspective:1400px}
+.bk{position:absolute;inset:0;border-radius:30px;background:var(--dk,#33335e);filter:brightness(.72);transition:transform .5s,background .4s}.bk.a{transform:rotate(-6deg) translate(-12px,6px)}.bk.c{transform:rotate(5deg) translate(12px,4px);filter:brightness(.86)}
+#card{position:absolute;inset:0;transform-style:preserve-3d;touch-action:pan-y;cursor:grab;will-change:transform}
+#card.deal{transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.face{position:absolute;inset:0;border-radius:30px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.face.f{background:var(--dk,#33335e);padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 60px -24px rgba(20,8,14,.7);transition:background .3s}
+.face.r{transform:rotateY(180deg);background:var(--night);display:grid;place-items:center;box-shadow:inset 0 0 0 10px var(--night),inset 0 0 0 11.5px rgba(242,179,94,.55)}.face.r svg{width:150px;height:150px}
+.dn{font-weight:600;opacity:.85;font-size:16px}
+#q{font-family:var(--serif);font-size:clamp(28px,7.4vw,37px);line-height:1.14;transition:font-size .35s}
+#card.dp #q{font-size:22px;opacity:.8}#dq{font-family:var(--serif);font-size:clamp(26px,6.6vw,32px);line-height:1.16;color:#ffe0ae;padding-top:16px;border-top:1.5px solid rgba(242,179,94,.5)}
+#card.dp #dq{animation:rise .5s both}@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+.f .acts{margin-top:auto;display:grid;gap:10px}
+#under{display:flex;justify-content:center;gap:10px;margin-top:44px;flex-wrap:wrap}
+</style>
+<section id="play"><div class="in">
+<div class="top"><h2>Draw one. Ask it out loud.</h2><p class="lead">These are real cards from the app's 13 decks. Swipe for another, or go deeper on one that's worth staying in.</p></div>
+<div id="chips" role="group" aria-label="Choose a deck"></div>
+<div id="table"><div class="bk a"></div><div class="bk c"></div>
+<div id="card"><div class="face f"><span class="dn" id="dn"></span><p id="q" aria-live="polite"></p><p id="dq" aria-live="polite" hidden></p>
+<div class="acts"><button class="b" id="deeper">Go deeper</button><button class="b g" id="send">Send this to the one you love</button></div></div>
+<div class="face r" aria-hidden="true"><svg><use href="#mark"/></svg></div></div></div>
+<div id="under"><button class="b g" id="next">Next card</button></div>
+</div></section>
+
+<style>
+#one{background:linear-gradient(var(--plum),var(--night) 82%);padding:clamp(56px,8vw,110px) 0 clamp(64px,8vw,110px);overflow-x:clip}
+#one .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:center}
+#one .t{display:grid;gap:22px}#one .lead{color:#e3cfc8}
+#res{background:#37272f;border-radius:28px;padding:28px 22px;min-height:264px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}#res .cap{font-size:14px}#res .pc{font-size:clamp(76px,9vw,104px)}#res .pc.w{font-size:36px;line-height:1.1;text-wrap:balance}#res .mk{font-size:20px;margin-bottom:12px}#res p{max-width:22em}
+#one .smp{margin:0;color:#d9c7bd}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,36px)}
+.nt{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:2px}.nt .hold{position:relative;width:200px;height:370px;max-width:100%}.nt .candle{left:50%;top:218px}.nt .wax{height:126px}
+.nt label{font-weight:600;font-size:18px;line-height:1.3;min-height:2.6em}.nt output{font-family:var(--serif);font-size:54px;line-height:1.1}.nt input{--tr:#7d5263;width:100%}.nt .ends{display:flex;justify-content:space-between;width:100%;font-size:15px;color:#d9c7bd}
+@media(max-width:860px){#one .in{grid-template-columns:minmax(0,1fr);gap:18px}#one .t{display:contents}#one .duo{order:1}#res{order:2;margin-top:14px}#one .smp{order:3}.nt .hold{height:345px}.nt .candle{top:210px}}
+</style>
+<section id="one"><div class="in">
+<div class="t"><h2>See what one night can do.</h2>
+<p class="lead">The app asks how known you feel before the first card, and again after the last one. Try it. Set the first candle for a normal evening, and the second for a really good talk.</p>
+<div id="res" role="status"><span class="cap" id="rl">Tonight you felt</span><b class="pc" id="rh"></b><b class="mk" id="rm">more known</b><p id="rp"></p></div>
+<p class="smp">This is the app's results card with your own example numbers, not a result from real couples.</p></div>
+<div class="duo">
+<div class="nt"><div class="hold"><div class="candle"><div class="wax"></div><canvas id="bf"></canvas></div></div><output id="bo" for="nb">5</output><label for="nb">Before the first card</label><input id="nb" type="range" min="1" max="10" step="1" value="5"><div class="ends" aria-hidden="true"><span>Distant</span><span>Known</span></div></div>
+<div class="nt"><div class="hold"><div class="candle"><div class="wax"></div><canvas id="af"></canvas></div></div><output id="ao2" for="na">8</output><label for="na">After the last one</label><input id="na" type="range" min="1" max="10" step="1" value="8"><div class="ends" aria-hidden="true"><span>Distant</span><span>Known</span></div></div>
+</div></div></section>
+
+<style>
+#how{background:var(--night);padding:clamp(72px,10vw,140px) 0 0}
+#how .hd{display:grid;gap:18px;max-width:760px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.st{min-height:84vh;display:flex;flex-direction:column;justify-content:center;gap:16px;opacity:.38;transition:opacity .4s}.st.on{opacity:1}
+.st h3{font-size:clamp(32px,3.9vw,50px)}.st p{color:#d9c7bd;font-size:19px;max-width:27em}
+.ph-w{position:sticky;top:68px;height:calc(100vh - 68px);display:grid;place-items:center}
+.ph{--s:1;width:300px;height:620px;transform:scale(var(--s)) rotate(2deg);border-radius:50px;background:#0b0709;padding:9px;box-shadow:0 0 0 1.5px #5d4552,0 50px 110px -30px rgba(242,179,94,.3)}
+@media(max-height:760px){.ph{--s:.86}}
+.sc{position:relative;width:100%;height:100%;border-radius:42px;overflow:hidden;background:var(--night)}
+.sc::after{content:"";transition:opacity .3s;position:absolute;left:50%;top:10px;width:84px;height:24px;margin-left:-42px;border-radius:14px;background:#0b0709}
+.v{position:absolute;inset:0;padding:48px 16px 20px;display:flex;flex-direction:column;gap:12px;opacity:0;transform:translateX(34px);transition:opacity .45s,transform .45s;pointer-events:none;font-size:14px;line-height:1.35}
+.v.on{opacity:1;transform:none}.v .cd{flex:1;border-radius:24px;background:#33335e;padding:20px 18px;display:flex;flex-direction:column;gap:12px}
+.v .bt{border-radius:24px;background:var(--gold);color:#2a1820;font-weight:700;text-align:center;padding:13px;font-size:15px}.v .bt.l{background:var(--text)}
+.sf{font-family:var(--serif)}.pn{background:#2a1d25;border:1px solid var(--line);border-radius:20px;padding:16px}
+
+.strip{position:relative;align-self:center;width:182px;transform:rotate(-2deg);container-type:inline-size;box-shadow:0 14px 34px rgba(0,0,0,.45);border-radius:9px}.strip img{display:block;width:100%;height:auto;border-radius:9px}.strip span{position:absolute;left:27cqw;top:215.5cqw;font-size:7.2cqw;line-height:1;color:#3a1f2b;white-space:nowrap}.strip i{color:#5b2338}
+.rc{display:flex;flex-direction:column;align-items:center;text-align:center;background:#37272f;border-radius:20px;padding:18px 14px;gap:3px}.cap{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#cdbcb6}.pc{font-family:var(--serif);font-weight:400;font-size:62px;line-height:1;color:#e3c296}.mk{font-size:15px;margin-bottom:10px}.so{color:#c4b1a8;font-size:12px}
+.shot{padding:0;transform:none;container-type:inline-size}.shot img{display:block;width:100%;height:auto}.shot b,.shot span{position:absolute;left:0;right:0;text-align:center;font-size:3.85cqw;line-height:1.2;color:#f3e7dc;white-space:nowrap}.shot b{font-weight:600}.sc:has(.shot.on)::after{opacity:0}
+.smp{font-size:14px;color:var(--soft);margin-top:-12px}
+@media(max-width:860px){.story{grid-template-columns:1fr;gap:0}.ph-w{order:-1;top:60px;height:52vh;background:var(--night);z-index:2;box-shadow:0 14px 18px var(--night)}.ph{--s:min(.78,calc(48vh / 640px));--s:.62;transform:scale(var(--s));margin:-130px}.st{min-height:44vh;justify-content:flex-start;padding-top:34px}.st p{font-size:17px}}
+</style>
+<section id="how"><div class="in">
+<div class="hd"><h2>One phone, two of you, and a night worth keeping.</h2></div>
+<div class="story">
+<div>
+<article class="st on"><h3>Take turns drawing a card.</h3><p>Put the phone between you. The cards run from playful to deep, and each one says who answers first. You talk to each other, not to a screen.</p></article>
+<article class="st"><h3>Go deeper when it's worth staying.</h3><p>Every card has a second question waiting behind it. That's often where the new stories are.</p></article>
+<article class="st"><h3>Notice how close you feel.</h3><p>Rate how known you feel before and after. It takes one tap each, and it shows you what a good conversation can do.</p></article>
+<article class="st"><h3>Keep the night.</h3><p>End with a photo strip of the two of you. Add a line you want to remember, share it if you like, and find it waiting next time.</p></article>
+</div>
+<div class="ph-w"><div class="ph" role="img" aria-label="The app: a question card, its deeper question, the results of a sample night, and a photo strip"><div class="sc" id="sc">
+<div class="v shot on"><img src="card.png" width="860" height="1868" alt=""></div>
+<div class="v shot"><img src="deeper.png" width="860" height="1868" alt=""></div>
+<div class="v shot"><img src="results.png" width="860" height="1868" alt=""><b style="top:61.2cqw">You talked for 17 minutes</b><span style="top:87.35cqw">That's what 17 minutes of real talk can do.</span></div>
+<div class="v" style="gap:14px"><div class="strip"><img src="strip.jpg" width="600" height="1473" alt=""><span class="sf">I want to know <i>you</i></span></div><p class="sf" style="font-size:22px;line-height:1.15;text-align:center">Tonight, kept.</p><div class="bt" style="margin-top:auto">Share tonight's strip</div></div>
+</div></div></div>
+</div>
+<p class="smp" style="padding-bottom:40px">The photos are of the couple this app was made for. The names, Ben and Katie, and the times and scores are examples.</p>
+</div></section>
+
+<style>
+#far{background:linear-gradient(var(--night),#1d1b38 180px,#1d1b38);padding:clamp(64px,8vw,110px) 0 0;text-align:center}
+#far .hd{display:grid;gap:18px;justify-items:center}
+#fs{display:block;width:100%;height:clamp(250px,34vw,400px);margin-top:20px}
+#fr{display:grid;gap:12px;justify-items:center;padding:26px 0 60px}#ml{font-family:var(--serif);font-size:32px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:min(460px,100%);height:44px;background:none;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--tr,#56528a)}input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--tr,#56528a)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--gold);margin-top:-14px;border:0;box-shadow:0 0 0 9px rgba(242,179,94,.2)}input[type=range]::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--gold);border:0;box-shadow:0 0 0 9px rgba(242,179,94,.2)}
+#dawn{height:clamp(200px,30vw,340px);background:linear-gradient(#1d1b38,#5b2338 32%,#a8505a 58%,#f2b35e 82%,var(--cream))}
+</style>
+<section id="far"><div class="in">
+<div class="hd"><h2>The miles don't get the last word.</h2><p class="lead">Our founder made this for his own long-distance relationship, to keep the conversations deep while they were apart. It works on a couch, and it works on a call: one of you holds the cards, and both of you answer.</p></div>
+<svg id="fs" aria-hidden="true"></svg>
+<div id="fr"><output id="ml" for="mi">1,200 miles apart</output><label class="vh" for="mi">Miles apart</label><input id="mi" type="range" min="0" max="3000" step="50" value="1200"></div>
+</div><div id="dawn"></div></section>
+
+<style>
+#price{background:var(--cream);color:var(--ink);padding:clamp(40px,6vw,80px) 0 clamp(72px,10vw,130px)}
+#price .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,7vw,100px);align-items:start}
+#price .lead{color:#6b4a56}#price .o{display:grid;gap:20px}
+.pr{background:var(--plum);color:var(--text);border-radius:28px;padding:28px;display:grid;gap:4px}.pr div{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.pr .n{font-family:var(--serif);font-size:58px;line-height:1.1}.pr hr{border:0;border-top:1px solid rgba(243,231,220,.25);margin:14px 0;width:100%}
+details{border-top:1.5px solid #dcc5b9}details:last-child{border-bottom:1.5px solid #dcc5b9}summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-family:var(--serif);font-size:24px;line-height:1.2;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:27px;width:11px;height:11px;border:solid var(--plum);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}details[open] summary::after{transform:rotate(225deg);top:32px}
+details p{padding:0 40px 22px 0;color:#553642}#price :focus-visible{outline-color:var(--plum)}
+@media(max-width:860px){#price .g2{grid-template-columns:1fr}}
+</style>
+<section id="price"><div class="in g2">
+<div class="o"><h2>Your first cards are free.</h2><p class="lead">Every deck is open from the start. Play about ten cards, then keep going if it's good for you both.</p>
+<div class="pr"><div><span class="n">$39.99</span><span>a year for the two of you</span></div><span style="color:#e3cfc8">About $3.33 a month.</span><hr><div><span class="n" style="font-size:36px">$6.99</span><span>a month, if you'd rather</span></div></div></div>
+<div>
+<details open><summary>Do we both need the app?</summary><p>No. It's made for one phone between two people. If you're apart, one of you runs the cards while you're on a call. One price covers you both.</p></details>
+<details><summary>When can we get it?</summary><p>It's planned for the App Store in February 2027, on iPhone first. Leave your email below and we'll tell you the day it's out.</p></details>
+<details><summary>What if one of us isn't a talker?</summary><p>That's who we had in mind. You never have to think up what to ask, you can skip any card, and playful decks are a fine place to stay all night.</p></details>
+<details><summary>We've been together for years. Is it still for us?</summary><p>Yes. People keep changing, and the answers do too. Couples who have run out of new things to talk about are a big part of why it exists.</p></details>
+<details><summary>Who can see what we say?</summary><p>Your names, notes, photos and answers stay on your phone. We never see them. The app sends us anonymous usage numbers, such as how many cards you played and how your ratings changed. There are no ads. The <a href="privacy/index.html">Privacy Policy</a> has the details.</p></details>
+<details><summary>Is it therapy?</summary><p>No. It's for conversation and connection. It isn't counseling, and it isn't medical or mental health advice.</p></details>
+<details><summary>Who is it for?</summary><p>Couples of every kind, 18 and over.</p></details>
+</div></div></section>
+
+<style>
+#join{background:linear-gradient(#5b2338,#1c1218);padding:clamp(80px,10vw,130px) 0 60px;text-align:center;overflow:hidden}
+#join .in{display:grid;gap:22px;justify-items:center;position:relative}
+#jc{position:relative;width:200px;height:390px;margin-bottom:0}#jc .candle{left:100px;top:210px}#jg{position:absolute;left:50%;top:170px;width:900px;height:900px;margin:-450px;border-radius:50%;background:radial-gradient(circle,rgba(242,179,94,.42),rgba(242,179,94,.1) 34%,transparent 62%);opacity:.35;transition:opacity .4s;pointer-events:none}
+#join form{display:flex;gap:10px;width:min(520px,100%);position:relative}#join input{flex:1;min-height:56px;border-radius:28px;border:1.5px solid rgba(243,231,220,.5);background:#2a1820;padding:0 22px;font-size:17px;width:100%}#join input::placeholder{color:#b79fa3}
+#jm{min-height:1.6em;color:#ffe0ae}
+footer{background:#1c1218;padding:30px 0 40px;color:var(--soft);font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}footer>.in>a:not(.brand){padding:10px 0;text-underline-offset:4px}footer button{background:none;border:0;padding:10px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){#join form{flex-direction:column}}
+</style>
+<section id="join"><div class="in">
+<div id="jg"></div><div id="jc"><div class="candle"><div class="wax"></div><canvas id="jf"></canvas></div></div>
+<h2 style="position:relative">What will you know by morning?</h2><p class="lead" style="color:#e3cfc8;position:relative">Leave your email and be first in when the doors open.</p>
+<form id="form" novalidate><label class="vh" for="em">Email address</label><input id="em" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><input id="ws" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;flex:none"><button class="b" style="min-height:56px">Get early access</button></form>
+<p id="jm" role="status"></p>
+</div></section>
+</main>
+<footer><div class="in"><a class="brand" href="#top" style="color:var(--text)"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a><span>For couples 18 and over. Not therapy or medical advice.</span><a href="privacy/index.html">Privacy Policy</a><a href="terms/index.html">Terms of Use</a><button id="pv">Website privacy</button><span>© 2026 I Want to Know You</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;color:var(--text);max-width:none;max-height:none}
+dialog::backdrop{background:rgba(16,9,13,.82)}
+.dlg{width:min(480px,100% - 32px);max-height:calc(100dvh - 32px);overflow:auto;margin:auto;border-radius:28px;background:#2a1820}.dlg>div{padding:28px;display:grid;gap:16px}.dlg h3{font-size:32px;padding-right:44px}
+.x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(243,231,220,.12);font-size:24px;line-height:1;z-index:3}
+.dlg .pq{font-family:var(--serif);font-size:23px;line-height:1.2;padding:20px;border-radius:20px;background:var(--dk,#33335e)}
+.dlg label{font-weight:600}.dlg input{display:block;width:100%;min-height:50px;margin-top:6px;border-radius:16px;border:1.5px solid rgba(243,231,220,.4);background:var(--night);padding:0 16px;font-size:17px;font-weight:400}
+#sm{color:#ffe0ae;min-height:1.5em;overflow-wrap:anywhere}
+#ask{width:100%;height:100dvh;margin:0;background:#150d12;overflow:auto}
+#ask .aw{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:70px 20px 30px;text-align:center;background:radial-gradient(circle at 50% 46%,rgba(242,179,94,.3),rgba(168,80,90,.16) 34%,transparent 66%)}
+#ask h2{font-size:clamp(38px,8vw,68px)}
+#ac{position:relative;width:min(340px,86vw);height:430px;perspective:1300px;padding:0;border:0;background:none;text-align:left}
+#ac .i{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(180deg) rotate(3deg);transition:transform .9s cubic-bezier(.2,.8,.2,1)}#ac.o .i{transform:none}#ac .face.f{gap:14px}#ac .sf{font-size:30px;line-height:1.15}#ac.dp .sf:first-of-type{font-size:20px;opacity:.8}
+</style>
+<dialog class="dlg" id="sd" aria-labelledby="sdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="sdh">Ask the one you love</h3><p class="pq" id="sq"></p>
+<label for="nm">Your first name (optional)<input id="nm" maxlength="16" autocomplete="given-name"></label><p id="sp" style="color:var(--soft)"></p>
+<button class="b" id="sg">Send it</button><button class="b g" id="ss">Save as a Story image</button><button class="b g" id="se">See what they'll see</button><p id="sm" role="status"></p></div></dialog>
+<dialog class="dlg" id="pd" aria-labelledby="pdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="pdh">Privacy on this site</h3><p>This page sets no cookies and has no ad trackers. Its fonts load from Google Fonts. Your test answers and the cards you draw stay in your browser and are gone when you close it.</p><p>If you send a question, your first name travels inside the link itself. We don't receive it, but anyone who has the link can read it.</p><p>If you give us your email for early access, we save it in a private Google Sheet with the date and the site you came from. We use it only to tell you about the launch, and we'll delete it if you ask. This covers the website only. The app has its own <a href="privacy/index.html">Privacy Policy</a>.</p></div></dialog>
+<dialog id="ask" aria-labelledby="ah"><button class="x" data-close aria-label="Close">×</button><div class="aw"><h2 id="ah"></h2>
+<button id="ac" aria-label="Turn the card over"><span class="i"><span class="face f"><span class="dn" id="ad"></span><span class="sf" id="aq"></span><span class="sf" id="a2" style="color:#ffe0ae;border-top:1.5px solid rgba(242,179,94,.5);padding-top:14px" hidden></span></span><span class="face r"><svg aria-hidden="true"><use href="#mark"/></svg></span></span></button>
+<p id="at" style="color:#e3d2c7;max-width:26em" aria-live="polite">They picked one question for you. Turn it over.</p>
+<div class="row" id="ab" style="justify-content:center" hidden><button class="b" id="ao">Ask one back</button><button class="b g" id="ag">Go deeper</button></div></div></dialog>
+
+<script type="application/json" id="cards">[
+["light-0", "What's a small, silly thing that instantly puts you in a good mood?", "Who taught you to enjoy little things like that, or did you figure it out on your own?"],
+["light-3", "What's the most \"you\" thing you own?", "What's the story behind it that I might not know yet?"],
+["light-4", "If a song played every time you walked into a room, what would it be?", "How do you want people to feel when you walk in, and do you think they do?"],
+["light-5", "What's a hill you'd happily die on that nobody else cares about?", "Where else in life do you hold firm, and where do you let go when maybe you shouldn't?"],
+["light-7", "What's your most irrational pet peeve?", "Is there something underneath it that's more real than it looks?"],
+["light-8", "What meal could you eat every week for the rest of your life?", "Which person or memory is tied up with that food?"],
+["light-9", "What were you weirdly good at as a kid?", "Where does that kid still show up in you today?"],
+["light-10", "If we opened a tiny business together, what would it be and who'd be the boss?", "What strength of mine would you want beside you if things got hard?"],
+["light-11", "What's the best compliment a stranger has ever given you?", "Why did it land so hard? Did it name something you hoped was true?"],
+["light-18", "What's a movie you can watch over and over?", "What does that story give you every time you return to it?"],
+["romance-0", "What was your honest first impression of me?", "What did you discover later that surprised you most?"],
+["romance-2", "What's a small thing I do that makes you feel loved?", "Is there a way of being loved you wish you got more of?"],
+["romance-3", "Which moment of ours would you relive exactly as it was?", "What made that moment feel so right? What was different about us then?"],
+["romance-4", "What's something about me you admire but haven't told me?", "Why haven't you said it until now?"],
+["romance-8", "What's a date you've always wanted to go on but never suggested?", "What held you back from asking?"],
+["romance-10", "If you wrote me a love letter tonight, what would the first line be?", "What would the rest say that's hard to say face to face?"],
+["romance-11", "What's your favorite ordinary moment with me?", "Why do the ordinary moments matter so much to you?"],
+["romance-14", "What's your favorite photo of us, and why?", "What do you remember feeling right before or after it was taken?"],
+["romance-18", "What do you love about the way I love you?", "What do you think I could learn about loving you even better?"],
+["romance-23", "What would our love story be called if it were a book?", "What would the next chapter be titled?"],
+["deep-0", "When do you feel most like yourself?", "What gets in the way of feeling that more often, and could I help clear it?"],
+["deep-2", "What are you quietly proud of that you rarely talk about?", "Why do you keep it quiet?"],
+["deep-5", "What does a really good life look like to you at eighty?", "Which part of that are you living now, and which part are you putting off?"],
+["deep-6", "Whose opinion of you shaped you the most?", "Is that voice still helping you, or is it time to turn it down?"],
+["deep-7", "What's a fear about the future you haven't said out loud?", "What would help you carry it a little more lightly?"],
+["deep-11", "What makes you feel safe?", "When did you first feel truly safe with me?"],
+["deep-15", "What part of yourself are you still getting to know?", "What makes it hard to look at directly?"],
+["deep-17", "What's a mistake that ended up shaping you for the better?", "How do you treat yourself when you make mistakes now?"],
+["deep-18", "What do you think people misunderstand about you most?", "What would you want them to see instead?"],
+["deep-23", "What do you wish you'd known at eighteen?", "Is there a version of that lesson you're still learning?"],
+["us-0", "What's one thing I did recently that you appreciated?", "Did you tell me at the time? What makes saying it easy or hard?"],
+["us-2", "When have you felt most connected to me lately?", "What made it possible, and how do we get more of it?"],
+["us-4", "How are we doing at making time for just us?", "What would a \"protected\" night each week look like for you?"],
+["us-5", "What's something you'd like more of from me? And less of?", "Which one feels most important to you right now?"],
+["us-7", "What do we do really well as a team?", "Where could we be a better team?"],
+["us-10", "Is there something you've wanted to ask me but haven't?", "What made it feel hard to ask?"],
+["us-16", "What's something we used to do that you miss?", "How could we bring it back?"],
+["us-24", "What's one thing you want to celebrate about us this week?", "Why that one?"],
+["roots-0", "Who was your best friend at age eight, and what did you two get up to?", "What did that friendship teach you about what you look for in people now?"],
+["roots-2", "What's a family tradition you'd like to keep alive?", "What feeling does it give you that you want to pass on?"],
+["roots-4", "What's your earliest happy memory?", "Who was there, and what made you feel safe?"],
+["roots-5", "How did your family show love?", "How does that shape the way you show love to me?"],
+["roots-10", "What's something you were told as a child that stuck with you?", "Is it actually true? Do you still believe it?"],
+["roots-11", "What smell or taste takes you straight back to childhood?", "What was happening in your life at that time?"],
+["roots-13", "What was your bedroom like as a kid?", "What did that space mean to you?"],
+["roots-21", "What's a story your family always tells about you?", "Does it feel true to who you are, or who they needed you to be?"],
+["future-0", "What's something you want us to do before we're old?", "What's one small step we could take toward it this year?"],
+["future-1", "Describe an ordinary Tuesday for us ten years from now.", "Which part of that picture matters most to you, and why?"],
+["future-4", "What tradition do you want us to start?", "What do you want it to mean to us in twenty years?"],
+["future-5", "What dream have you shelved that you'd like to pick back up?", "What would you need from me to actually go for it?"],
+["future-8", "What should our home feel like, more than look like?", "When have you felt that feeling before?"],
+["future-10", "If you could fast-forward to one future moment of ours, which would it be?", "Why that one? What does it prove to you?"],
+["future-11", "What adventure should we have in the coming year?", "What would you want us to bring home from it, besides photos?"],
+["future-16", "What kind of old couple do you hope we'll be?", "What small habits now will get us there?"],
+["whatif-1", "If you could have dinner with anyone, living or dead, who would it be?", "What's the one question you'd most want them to answer?"],
+["whatif-2", "If we could swap lives for a day, what would you do first as me?", "What do you think would surprise you about being me?"],
+["whatif-4", "If you could relive one day of your life, which would it be?", "Would you change anything, or just soak it in?"],
+["whatif-6", "If you could time travel to meet your younger self, what age would you visit?", "What would you most want them to hear?"],
+["whatif-12", "If we lived on a deserted island, what three things would you bring?", "Which one is really for me?"],
+["whatif-16", "If you were a character in a novel, what genre would your life be?", "And what genre would our relationship be?"],
+["whatif-17", "If you could read minds for a day, whose would you read?", "Would you read mine? Why or why not?"],
+["whatif-19", "If we started a band, what would we be called, and what would we play?", "Who would be the lead singer, honestly?"],
+["values-0", "What value do you try hardest to live by?", "When was it hardest to keep, and what did you do?"],
+["values-4", "What's something you'll never compromise on?", "Where did that conviction come from?"],
+["values-5", "What does a good apology sound like to you?", "Who taught you how to apologize, or not?"],
+["values-11", "What's more important to you: being right or being kind?", "When is that hard to choose?"],
+["values-13", "How do you feel about asking for help?", "What makes it hard?"],
+["values-18", "What does freedom mean to you in a relationship?", "When have you felt it, and when have you not?"],
+["values-22", "What's the most important lesson life has taught you?", "Who were you before you learned it?"],
+["values-24", "What's something you believe that most people don't?", "How did you come to believe it?"],
+["little-0", "What was the best part of your day today?", "Why did that part stand out?"],
+["little-1", "What's a small thing that made you smile this week?", "Do you notice those moments more or less than you used to?"],
+["little-4", "What's a tiny habit that makes your life better?", "Who or what got you started on it?"],
+["little-5", "What's something beautiful you saw recently?", "Did you share it with anyone?"],
+["little-8", "What's an ordinary object you'd be sad to lose?", "What memory does it hold?"],
+["little-19", "What's a little thing I do that makes your day easier?", "What's one more thing I could do?"],
+["little-21", "What's a moment from today you'd like to remember?", "What made it worth keeping?"],
+["little-24", "What made you laugh today?", "Do you think you laugh enough these days?"],
+["flirty-0", "What did you notice about how I looked the first time we met?", "What did you think about me later that night?"],
+["flirty-2", "What's the most attractive thing I do without realizing it?", "When did you first notice it?"],
+["flirty-4", "When did you last want to kiss me but didn't?", "What stopped you, and what would you do now?"],
+["flirty-7", "What little touch from me makes you melt?", "How can I tell when you're wanting it?"],
+["flirty-8", "If tonight were a movie scene, what would happen next?", "Who makes the first move in your version, and why?"],
+["flirty-12", "What's the best kiss we've ever had?", "What made it different from the rest?"],
+["flirty-18", "What's a look I give you that you love?", "What do you think I'm thinking when I give it?"],
+["flirty-20", "If we were strangers meeting at a bar tonight, what would your opening line be?", "Would it work on me? Why?"],
+["faith-0", "What first made faith feel real to you?", "Was it a person, a moment or a place?"],
+["faith-1", "When do you feel closest to God, or to whatever you'd call something bigger than you?", "How could we make more room for that in our week?"],
+["faith-2", "What's a prayer, verse or saying that has carried you through a hard time?", "What was happening when you first needed it?"],
+["faith-5", "When has your faith been tested?", "What held you steady, or what helped you find your way back?"],
+["faith-8", "Who has been a spiritual mentor to you?", "What did they see in you?"],
+["faith-14", "When have you seen grace in our relationship?", "How did it change things between us?"],
+["apart-1", "When do you miss me the most during the day?", "What do you do in that moment?"],
+["apart-3", "What's the first thing you want to do when we're together again?", "And the second thing?"],
+["apart-4", "How do you picture the day we finally close the distance?", "What would that first ordinary morning look like?"],
+["apart-7", "What's a habit of mine you miss when we're apart?", "Is there a way I could do it over a call?"],
+["apart-11", "What do you think distance has taught us about each other?", "What has it taught you about yourself?"],
+["apart-13", "What's a song we should both listen to at the same time tonight?", "What do you want me to think of when I hear it?"],
+["apart-16", "If we could teleport to each other for one hour tonight, what would we do?", "What would you want to say face to face?"],
+["apart-29", "When did you last feel like the distance disappeared, even for a moment?", "What made it disappear?"]
+]</script>
+<script>
+{
+// ---- Settings for launch day ----
+const SITE='https://iwanttoknowyou.com/';
+const FORM_ENDPOINT='https://script.google.com/macros/s/AKfycbwdXziiINj4u97c3xHyhPHgam4NPsiulzuqCB_Bh2kTY--6PT2zOxuL7HcyeK6ATrHQ/exec'; // saves to the "early access sign-ups" Google Sheet
+// ---------------------------------
+const $=i=>document.getElementById(i),LIVE=location.hostname.endsWith('iwanttoknowyou.com'),CALM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const DECKS={mix:['Mix it up','#33335e'],light:['Light & playful','#a03f4b'],romance:['Romantic','#8c2f50'],deep:['Deep','#33335e'],us:['Check-in','#5b3a6b'],roots:['Roots & memories','#6e4426'],future:['Dreams & future','#24566a'],whatif:['What if','#8a4124'],values:['Values','#28514a'],little:['Little things','#7d3560'],flirty:['Flirty','#96265c'],faith:['Faith & meaning','#5f4a1c'],apart:['Long distance','#2b4f72']};
+const CARDS=JSON.parse($('cards').textContent).map(([id,q,d])=>({id,q,d,deck:id.split('-')[0]})),BY=Object.fromEntries(CARDS.map(c=>[c.id,c]));
+const shuffle=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+// ---- Flame: a small WebGL shader, with a plain CSS glow where WebGL is missing ----
+function flame(cv){
+ const o={lean:0,size:1},g=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true});
+ if(!g){cv.style.background='radial-gradient(ellipse 13% 27% at 50% 58%,#fff6d8,#f2b35e 55%,transparent)';return o}
+ const d=Math.min(devicePixelRatio||1,2);cv.width=200*d;cv.height=260*d;g.viewport(0,0,cv.width,cv.height);
+ const sh=(t,s)=>{const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);return x},p=g.createProgram();
+ g.attachShader(p,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0.,1.);}'));
+ g.attachShader(p,sh(g.FRAGMENT_SHADER,`precision highp float;varying vec2 v;uniform float t,l,s;
+ float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*4375.85);}
+ float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+ void main(){float y=(v.y-.09)/(.74*s);float x=(v.x-.5)/(.55+.45*s);
+ float k=smoothstep(.05,1.,y);x-=l*y*y*.5;x+=(n(vec2(1.7,y*2.2-t*1.7))-.5)*.2*k+(n(vec2(9.,y*5.-t*3.))-.5)*.05*k;
+ y+=(n(vec2(t*2.3,3.))-.5)*.1*y;float yc=clamp(y,0.,1.);
+ float w=.31*pow(yc,.42)*pow(1.-yc,.78);float q=w>.001?abs(x)/w:9.;
+ float a=(1.-smoothstep(.62,1.08,q))*step(0.,y)*step(y,1.);
+ float c=(1.-smoothstep(0.,.8,q))*(1.-smoothstep(.45,.95,y));
+ vec3 col=mix(vec3(.93,.42,.16),vec3(1.,.74,.32),1.-smoothstep(.3,1.,q));col=mix(col,vec3(1.,.96,.82),c);
+ float b=(1.-smoothstep(0.,.2,y));col=mix(col,vec3(.30,.32,.72),b*.75);a*=mix(1.,.6,b);
+ float r=length(vec2(x*1.25,(y-.4)*.62));float gl=exp(-r*r*17.)*.34;
+ vec2 e=min(v,1.-v);gl*=smoothstep(0.,.18,min(e.x,e.y));
+ gl_FragColor=vec4(col*a+vec3(1.,.62,.27)*gl*(1.-a),a+gl*.5*(1.-a));}`));
+ g.linkProgram(p);g.useProgram(p);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);
+ const A=g.getAttribLocation(p,'a');g.enableVertexAttribArray(A);g.vertexAttribPointer(A,2,g.FLOAT,false,0,0);
+ const [T,L,S]=['t','l','s'].map(u=>g.getUniformLocation(p,u));let on=false,id=0;
+ const draw=ms=>{g.uniform1f(T,(ms/1000)%600);g.uniform1f(L,o.lean);g.uniform1f(S,o.size);g.drawArrays(g.TRIANGLES,0,3)};
+ const loop=ms=>{draw(ms);o.tick?.(ms);id=on?requestAnimationFrame(loop):0};
+ o.draw=()=>draw(2400);draw(2400);
+ if(!CALM)new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting;if(on&&!id)id=requestAnimationFrame(loop)}).observe(cv);
+ return o}
+
+// ---- Hero: the candle follows you and uncovers questions ----
+const hero=$('hero'),field=$('field'),hf=flame($('hf'));
+let P={x:0,y:0},G={x:0,y:0},last=-1e9,W=0,H=0;
+const home=()=>W>760?{x:W*.76,y:H*.5}:{x:W*.5,y:H*.8};
+const put=()=>{hero.style.setProperty('--x',P.x+'px');hero.style.setProperty('--y',P.y+'px');$('hc').style.transform=`translate(${P.x}px,${P.y+30}px)`;$('glow').style.transform=`translate(${P.x}px,${P.y}px)`};
+function lay(){
+ W=hero.clientWidth;H=hero.clientHeight;const R=hero.getBoundingClientRect(),b=$('hbox').getBoundingClientRect(),phone=W<=760;
+ const used=[{l:b.left-26,t:b.top-R.top-14,r:b.right+(phone?0:16),b:b.bottom-R.top+12},{l:0,t:0,r:W,b:70},{l:0,t:H-54,r:W,b:H},(q=>({l:q.x-(phone?20:36),t:q.y-(phone?90:130),r:q.x+(phone?20:36),b:q.y+(phone?110:200)}))(home())];
+ field.textContent='';let miss=0;
+ for(const c of shuffle(phone?CARDS.filter(c=>c.q.length<52):CARDS)){if(miss>45)break;
+  const e=document.createElement('button');e.tabIndex=-1;e.textContent=c.q;const f=phone?15+Math.random()*3:16+Math.random()*11;
+  e.style.cssText=`font-size:${f}px;width:${phone?W*(.36+Math.random()*.07):f*10+Math.random()*50}px`;field.append(e);
+  const w=e.offsetWidth,h=e.offsetHeight;let ok=0;
+  for(let k=0;k<90&&!ok;k++){const l=(phone?8:-20)+Math.random()*(W-w+(phone?-16:30)),t=66+Math.random()*(H-h-110);
+   if(used.every(u=>l>u.r+6||l+w<u.l-6||t>u.b+4||t+h<u.t-4)){ok=1;used.push({l,t,r:l+w,b:t+h});e.style.left=l+'px';e.style.top=t+'px'}}
+  if(!ok){e.remove();miss++}else e.onclick=()=>{show(c);$('table').scrollIntoView({block:'center'})}}
+ P=home();G=home();put()}
+let lw=0;const relay=()=>{if(innerWidth!==lw){lw=innerWidth;lay()}};relay();document.fonts?.ready.then(lay);addEventListener('resize',relay);
+const aim=e=>{const r=hero.getBoundingClientRect();G={x:e.clientX-r.left,y:Math.max(110,e.clientY-r.top)};last=performance.now();if(CALM){P=G;put()}};
+hero.addEventListener('pointermove',aim);hero.addEventListener('pointerdown',aim);
+hf.tick=ms=>{if(ms-last>3500){const h=home(),s=ms/1000;G={x:h.x+Math.sin(s*.33)*W*(W>760?.13:.22),y:h.y+Math.sin(s*.47)*H*(W>760?.17:.07)}}
+ const k=ms-last>3500?.018:.13,dx=(G.x-P.x)*k;P.x+=dx;P.y+=(G.y-P.y)*k;hf.lean+=(Math.max(-1.1,Math.min(1.1,-dx*.075))-hf.lean)*.12;put()};
+addEventListener('scroll',()=>$('nav').classList.toggle('s',scrollY>40),{passive:true});
+
+// ---- The test ----
+const TEST=['light-8','roots-0','deep-2','future-5','deep-18'].map(i=>BY[i]);let ans=[];
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+function test(){const box=$('tc'),i=ans.length,g=TEST.filter((c,j)=>!ans[j]);box.textContent='';
+ box.append(el('div',{className:'dots'},...TEST.map((_,j)=>el('i',{className:j<i?(ans[j]?'k':'u'):''}))));
+ if(i<TEST.length){const add=v=>()=>{ans.push(v);test();box.querySelector('button').focus({preventScroll:true})};
+  box.append(el('p',{className:'q2',textContent:`Question ${i+1} of ${TEST.length}. You ask them:`}),el('h3',{textContent:TEST[i].q}),el('div',{className:'bt'},el('button',{className:'b p',textContent:'I know this',onclick:add(true)}),el('button',{className:'b o',textContent:"I'd be guessing",onclick:add(false)})))}
+ else{const n=g.length;
+  box.append(el('h3',{textContent:n?`You'd be guessing on ${n} of ${TEST.length}.`:'You know them well.'}),el('p',{className:'q2',textContent:n?`That's ${n===1?'one conversation':n+' conversations'} you haven't had yet. Start with ${n===1?'this one':'any of these'}.`:'Now check. Ask one and see if the answer is still the one you remember.'}),
+  el('ul',{},...(n?g:TEST.slice(2,4)).slice(0,5).map(c=>el('li',{},el('span',{textContent:c.q}),el('button',{textContent:'Ask them',ariaLabel:'Ask them: '+c.q,onclick:()=>send(c)})))),
+  el('div',{className:'bt'},el('button',{className:'b p',textContent:'Challenge a friend',onclick:async e=>{const b=e.currentTarget;const r=await share(n?`I'd be guessing on ${n} of ${TEST.length} questions about the person I love. How well do you know yours?`:'I say I know the person I love. How well do you know yours?',SITE+'#test');b.textContent=r==='copied'?'Link copied':b.textContent;if(r==='failed')b.textContent='Copying is blocked here'}}),el('button',{className:'b o',textContent:'Start over',onclick:()=>{ans=[];test()}})))}}
+test();
+
+// ---- The deck ----
+const card=$('card');let deck='mix',pile=[],cur;
+for(const k in DECKS)$('chips').append(el('button',{textContent:DECKS[k][0],onclick(){deck=k;pile=[];chip();next()}}));
+const chip=()=>[...$('chips').children].forEach((b,i)=>b.setAttribute('aria-pressed',Object.keys(DECKS)[i]===deck));chip();
+function show(c){cur=c;$('play').style.setProperty('--dk',DECKS[c.deck][1]);$('dn').textContent=DECKS[c.deck][0];$('q').textContent=c.q;$('dq').textContent=c.d;$('dq').hidden=true;card.classList.remove('dp');$('deeper').hidden=false}
+function next(dir=1){if(!pile.length)pile=shuffle(CARDS.filter(c=>(deck==='mix'||c.deck===deck)&&c!==cur));
+ show(pile.pop());card.classList.remove('deal');card.style.opacity=1;
+ if(CALM){card.style.transform='';return}
+ card.style.transform=`translate(${dir*30}px,-30px) rotateY(${dir*180}deg) rotate(${dir*6}deg)`;card.offsetWidth;card.classList.add('deal');card.style.transform=''}
+function toss(dir){if(CALM)return next();card.classList.add('deal');card.style.transform=`translate(${dir*130}%,40px) rotate(${dir*24}deg)`;card.style.opacity=0;setTimeout(()=>next(-dir),260)}
+show(BY['deep-2']);
+$('next').onclick=()=>toss(1);
+$('deeper').onclick=()=>{card.classList.add('dp');$('dq').hidden=false;$('deeper').hidden=true;$('send').focus({preventScroll:true})};
+$('send').onclick=()=>send(cur);
+let sx=null,sd=0;card.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;sx=e.clientX;sd=0;card.setPointerCapture(e.pointerId);card.classList.remove('deal')});
+card.addEventListener('pointermove',e=>{if(sx===null)return;sd=e.clientX-sx;card.style.transform=`translate(${sd}px,${Math.abs(sd)*.06}px) rotate(${sd*.05}deg)`});
+const drop=()=>{if(sx===null)return;sx=null;if(Math.abs(sd)>80)toss(Math.sign(sd));else{card.classList.add('deal');card.style.transform=''}};card.addEventListener('pointerup',drop);card.addEventListener('pointercancel',drop);
+
+// ---- Sending a question ----
+async function share(text,url){
+ if(navigator.share&&matchMedia('(pointer:coarse)').matches)try{await navigator.share({text,url});return 'shared'}catch(e){if(e.name==='AbortError')return 'closed'}
+ try{await navigator.clipboard.writeText(text+' '+url);return 'copied'}catch(e){return 'failed'}}
+let sc;const slug=()=>$('nm').value.normalize('NFD').replace(/[^a-z]/gi,'').slice(0,16),cap=s=>s.charAt(0).toUpperCase()+s.slice(1).toLowerCase(),who=n=>(n?cap(n):'Someone')+' wants to know you.';
+const code=()=>sc.id+(slug()?'-from-'+slug().toLowerCase():''),link=()=>SITE+'ask/#'+code();
+const pre=()=>$('sp').textContent=`They'll see “${who(slug())}” and a card to turn over. The question stays hidden until they do.`;
+function send(c){sc=c;$('sd').style.setProperty('--dk',DECKS[c.deck][1]);$('sq').textContent=c.q;$('sm').textContent='';pre();$('sd').showModal()}
+$('nm').oninput=pre;
+$('sg').onclick=async()=>{const r=await share('I want to know you.',link()),s=$('sm');s.textContent=r==='copied'?'Copied. Paste it in a message to them.'+(LIVE?'':' The link will open once iwanttoknowyou.com is live.'):r==='failed'?'Copying is blocked here. The link: '+link():r==='shared'?'Sent. Now wait for the answer.':''};
+$('se').onclick=()=>{$('sd').close();ask(sc,slug())};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+document.querySelectorAll('.dlg').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+$('pv').onclick=()=>$('pd').showModal();
+$('ss').onclick=async()=>{const s=$('sm');s.textContent='Making your image…';await document.fonts?.ready;const b=await story(sc);const name='i-want-to-know-you.png';
+ if(self.claude?.use){const d=await Promise.race([claude.use('downloads'),new Promise(r=>setTimeout(r,8000,null))]);if(!d){s.textContent="Saving images isn't available in this view.";return}try{await d.save({filename:name,data:b});s.textContent='Saved.'}catch(e){s.textContent='The image was not saved.'}return}
+ const f=new File([b],name,{type:'image/png'});if(matchMedia('(pointer:coarse)').matches&&navigator.canShare?.({files:[f]}))try{await navigator.share({files:[f]});s.textContent='';return}catch(e){if(e.name==='AbortError'){s.textContent='';return}}
+ const a=el('a',{href:URL.createObjectURL(b),download:name});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000);s.textContent='Saved to your downloads.'};
+function story(c){const v=el('canvas',{width:1080,height:1920}),x=v.getContext('2d');let g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#1c1218');g.addColorStop(1,'#5b2338');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ g=x.createRadialGradient(540,900,60,540,900,900);g.addColorStop(0,'rgba(242,179,94,.42)');g.addColorStop(1,'rgba(242,179,94,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+ const F='"DM Serif Display",Georgia,serif',wrap=(t,w)=>{const o=[''];for(const k of t.split(' ')){const l=o.length-1,n=o[l]?o[l]+' '+k:k;if(x.measureText(n).width>w)o.push(k);else o[l]=n}return o};
+ const rr=(a,b,w,h,r,f)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fillStyle=f;x.fill()};
+ x.textAlign='center';x.fillStyle='#f3e7dc';x.font='92px '+F;x.fillText("Someone I love,",540,290);x.fillText('answer me this.',540,392);
+ x.save();x.translate(540,980);x.rotate(-.09);rr(-370,-440,740,880,64,'#a8505a');x.restore();x.save();x.translate(540,980);x.rotate(.03);rr(-370,-440,740,880,64,DECKS[c.deck][1]);
+ x.textAlign='left';x.fillStyle='rgba(243,231,220,.85)';x.font='600 36px Figtree,system-ui,sans-serif';x.fillText(DECKS[c.deck][0],-300,-340);x.fillStyle='#f3e7dc';x.font='74px '+F;wrap(c.q,600).forEach((l,i)=>x.fillText(l,-300,-230+i*88));x.restore();
+ x.textAlign='center';x.fillStyle='#f3e7dc';x.font='56px '+F;x.fillText('I want to know you',540,1680);x.fillStyle='#f2b35e';x.font='600 40px Figtree,system-ui,sans-serif';x.fillText('iwanttoknowyou.com',540,1750);
+ return new Promise(r=>v.toBlob(r,'image/png'))}
+
+// ---- Receiving a question: #ask-deep-2-from-ben ----
+let ac;function ask(c,n){ac=c;$('ah').textContent=who(n);$('ask').style.setProperty('--dk',DECKS[c.deck][1]);$('ac').className='';$('ad').textContent=DECKS[c.deck][0];$('aq').textContent='';$('a2').textContent='';$('a2').hidden=true;$('ab').hidden=true;$('ag').hidden=false;$('at').textContent='They picked one question for you. Turn it over.';$('ask').showModal();$('ac').focus()}
+$('ac').onclick=()=>{if($('ac').classList.contains('o'))return;$('aq').textContent=ac.q;$('a2').textContent=ac.d;$('ac').classList.add('o');$('ac').ariaLabel=ac.q;$('at').textContent="Don't text the answer. Tell them tonight.";$('ab').hidden=false};
+$('ag').onclick=()=>{$('ac').classList.add('dp');$('a2').hidden=false;$('ag').hidden=true;$('ac').ariaLabel=ac.q+' '+ac.d};
+$('ao').onclick=()=>{$('ask').close();$('table').scrollIntoView({block:'center'});next()};
+const read=()=>{const m=/^#ask-([a-z]+-\d+)(?:-from-([a-z]{1,16}))?$/i.exec(location.hash);if(m&&BY[m[1].toLowerCase()]&&!$('ask').open)ask(BY[m[1].toLowerCase()],m[2])};read();addEventListener('hashchange',read);
+
+// ---- One night: two flames, before and after ----
+const bf=flame($('bf')),af=flame($('af'));
+function night(){const b=+$('nb').value,a=+$('na').value,d=a-b,k=n=>.3+.07*n;bf.size=k(b);af.size=k(a);if(CALM){bf.draw?.();af.draw?.()}$('bo').textContent=b;$('ao2').textContent=a;
+ const up=d>0;$('rl').hidden=$('rm').hidden=!up;$('rh').classList.toggle('w',!up);
+ $('rh').textContent=up?Math.round(d/b*100)+'%':d<0?'Tonight was a quieter one.':a===10?'You were already there.':'Right where you started.';
+ $('rp').textContent=`You started at ${b}. You're ending at ${a}. `+(up?`That's ${d} point${d===1?'':'s'} in one night.`:d<0?'Some questions take more than one night, and it helps to notice.':'You still spent the evening talking to each other.')}
+night();for(const i of['nb','na'])$(i).addEventListener('input',night);
+
+// ---- How it works ----
+const sts=[...document.querySelectorAll('.st')],vs=[...document.querySelectorAll('.v')];
+const stepIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const i=sts.indexOf(e.target);sts.forEach((s,j)=>s.classList.toggle('on',i===j));vs.forEach((s,j)=>s.classList.toggle('on',i===j))}}),{rootMargin:innerWidth>860?'-50% 0px -49% 0px':'-72% 0px -27% 0px'});sts.forEach(s=>stepIO.observe(s));
+const man=(x,y,r,c)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="${c}"><path d="M-46 92C-46 48-26 38-9 34V18H9V34C26 38 46 48 46 92Z"/><ellipse rx="19" ry="23"/><path d="M-21 0C-25-32 24-34 21-2C16-14 4-16-6-15C-14-14-18-8-21 0Z"/></g>`,
+woman=(x,y,r,c)=>`<g transform="translate(${x} ${y}) rotate(${r})" fill="${c}"><path d="M-40 92C-40 52-22 40-8 36V18H8V36C22 40 40 52 40 92Z"/><ellipse rx="17" ry="21"/><path d="M-19 40C-30 20-28-29 1-29C30-29 29 20 20 42C14 30 17 6 13-8C4-6-8-10-13-14C-17 6-13 28-19 40Z"/></g>`;
+
+// ---- Near or far ----
+function far(){const s=$('fs'),v=+$('mi').value,w=s.clientWidth<640?600:1100,m=w/2,d=94+(m-94-104)*v/3000,A=m-d,B=m+d,y=120;s.setAttribute('viewBox',`0 0 ${w} 400`);
+ const n=v?Math.round(3+v/170):0,x1=A+92,x2=B-92,sag=30+v/3000*70;let bul='';for(let i=1;i<=n;i++){const t=i/(n+1),x=x1+(x2-x1)*t,yy=y+4*sag*t*(1-t);bul+=`<circle cx="${x}" cy="${yy+9}" r="22" fill="url(#hl)"/><circle cx="${x}" cy="${yy+9}" r="5.500" fill="#ffd99a"/>`}
+ const stars=Array.from({length:44},(_,i)=>`<circle cx="${(i*173.300)%w}" cy="${(i*67.700)%210}" r="${i%5?1.100:2}" fill="#f3e7dc" opacity="${i%3?.4:.8}"/>`).join('');
+ const home=(x,p,f)=>`<g transform="translate(${x} 0)"><path d="M-94 400V96L${f} 52L94 96V400Z" fill="#3d2240"/><rect x="-62" y="122" width="124" height="158" rx="10" fill="#f2b35e"/><rect x="-62" y="122" width="124" height="158" rx="10" fill="url(#wn)"/><g clip-path="url(#wc)">${p}</g><path d="M0 122V280M-62 176H62" stroke="#3d2240" stroke-width="4" opacity=".55"/><rect x="-70" y="280" width="140" height="10" rx="3" fill="#5b3a6b"/><rect x="-60" y="322" width="44" height="50" rx="5" fill="#2c1931"/><rect x="16" y="322" width="44" height="50" rx="5" fill="#2c1931"/></g>`;
+ s.innerHTML=`<defs><radialGradient id="hl"><stop stop-color="#f2b35e" stop-opacity=".6"/><stop offset="1" stop-color="#f2b35e" stop-opacity="0"/></radialGradient><linearGradient id="wn" x2="0" y2="1"><stop stop-color="#ffe6b5" stop-opacity=".8"/><stop offset="1" stop-color="#a8505a" stop-opacity=".55"/></linearGradient><clipPath id="wc"><rect x="-62" y="122" width="124" height="158" rx="10"/></clipPath></defs>${stars}<path d="M0 372Q${w*.25} 318 ${w*.5} 356T${w} 340V400H0Z" fill="#2a2148"/>${n?`<path d="M${x1} ${y}Q${m} ${y+sag*2} ${x2} ${y}" fill="none" stroke="#8f86b8" stroke-width="2"/>`:''}${home(A,man(12,204,6,'#3a1f2b'),94)}${home(B,woman(-12,208,-6,'#3a1f2b'),-94)}${bul}`;
+ $('ml').textContent=v?v.toLocaleString('en-US')+' miles apart':'Same couch'}
+far();$('mi').oninput=far;new ResizeObserver(far).observe($('fs'));
+
+// ---- Early access: the flame grows as you type ----
+const jf=flame($('jf'));const feed=()=>{const k=Math.min(1,$('em').value.length/18);jf.size=.42+.58*k;$('jg').style.opacity=.35+.65*k;if(CALM)jf.draw?.()};feed();$('em').addEventListener('input',feed);
+$('form').onsubmit=async e=>{e.preventDefault();const m=$('jm'),i=$('em');
+ if(!i.checkValidity()||!i.value){m.textContent='Enter an email address like you@example.com.';i.focus();return}
+ if(!FORM_ENDPOINT){m.textContent="Sign-ups aren't switched on yet, so your email was not saved. Please come back soon.";return}
+ if(self.claude?.use){m.textContent='This is a preview, so your email was not saved. Sign-ups work on the live website.';return}
+ const btn=e.target.querySelector('button');btn.disabled=true;m.textContent='Sending…';
+ try{let from='';try{from=new URLSearchParams(location.search).get('from')||(document.referrer?new URL(document.referrer).hostname.replace('www.','').replaceAll('.','-'):'')}catch(x){}
+  const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams({email:i.value.trim(),website:$('ws').value,source:from||'direct'})}),j=await r.json();
+  if(j.ok){e.target.reset();feed();m.textContent="You're on the list. We'll write when it's time."}else m.textContent=j.error==='email'?'That email address doesn\'t look right. Check it and try again.':"We couldn't save that just now. Please try again later."}
+ catch(x){m.textContent="That didn't go through. Check your connection and try again."}finally{btn.disabled=false}};
+
+// ---- Candle sound, made in the browser ----
+let au;$('snd').onclick=async()=>{const b=$('snd'),on=b.getAttribute('aria-pressed')!=='true';
+ try{if(!au){const c=new (self.AudioContext||webkitAudioContext)(),z=c.createBuffer(1,c.sampleRate*6,c.sampleRate),a=z.getChannelData(0);let l=0;for(let i=0;i<a.length;i++){l=(l+.02*(Math.random()*2-1))/1.02;a[i]=l*1.300}
+  for(let k=0;k<46;k++){const s=Math.random()*(a.length-1500)|0,v=.08+Math.random()*.4,q=60+Math.random()*260;for(let i=0;i<1400;i++)a[s+i]+=(Math.random()*2-1)*v*Math.exp(-i/q)}
+  for(let i=0;i<4000;i++){const t=i/4000;a[i]*=t;a[a.length-1-i]*=t}
+  const s=c.createBufferSource(),g=c.createGain();s.buffer=z;s.loop=true;g.gain.value=.3;s.connect(g).connect(c.destination);s.start();au=c}
+ await(on?au.resume():au.suspend());b.setAttribute('aria-pressed',on)}catch(e){}};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
