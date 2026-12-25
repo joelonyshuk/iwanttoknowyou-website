@@ -26,6 +26,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-heigh
 h2{font-size:clamp(36px,5.4vw,64px)}
 button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#ac.quiet{outline:0}
 .in{width:min(1180px,100% - 40px);margin-inline:auto}
 .b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border:0;border-radius:28px;background:var(--gold);color:#2a1820;font-weight:700;text-decoration:none;transition:transform .15s}
 .b:active{transform:scale(.97)}.b.g{background:transparent;color:var(--text);box-shadow:inset 0 0 0 1.5px rgba(243,231,220,.4)}
@@ -507,7 +508,8 @@ function story(c){const v=el('canvas',{width:1080,height:1920}),x=v.getContext('
  return new Promise(r=>v.toBlob(r,'image/png'))}
 
 // ---- Receiving a question: #ask-deep-2-from-ben ----
-let ac;function ask(c,n){ac=c;$('ah').textContent=who(n);$('ask').style.setProperty('--dk',DECKS[c.deck][1]);$('ac').className='';$('ad').textContent=DECKS[c.deck][0];$('aq').textContent='';$('a2').textContent='';$('a2').hidden=true;$('ab').hidden=true;$('ag').hidden=false;$('at').textContent='They picked one question for you. Turn it over.';$('ask').showModal();$('ac').focus()}
+let ac;function ask(c,n){ac=c;$('ah').textContent=who(n);$('ask').style.setProperty('--dk',DECKS[c.deck][1]);$('ac').className='quiet';$('ad').textContent=DECKS[c.deck][0];$('aq').textContent='';$('a2').textContent='';$('a2').hidden=true;$('ab').hidden=true;$('ag').hidden=false;$('at').textContent='They picked one question for you. Turn it over.';$('ask').showModal();$('ac').focus()}
+addEventListener('keydown',()=>$('ac').classList.remove('quiet'),true);
 $('ac').onclick=()=>{if($('ac').classList.contains('o'))return;$('aq').textContent=ac.q;$('a2').textContent=ac.d;$('ac').classList.add('o');$('ac').ariaLabel=ac.q;$('at').textContent="Don't text the answer. Tell them tonight.";$('ab').hidden=false};
 $('ag').onclick=()=>{$('ac').classList.add('dp');$('a2').hidden=false;$('ag').hidden=true;$('ac').ariaLabel=ac.q+' '+ac.d};
 $('ao').onclick=()=>{$('ask').close();$('table').scrollIntoView({block:'center'});next()};
