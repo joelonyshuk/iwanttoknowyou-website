@@ -54,14 +54,19 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 #nav .b{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
 #nav .sm{display:none}
 #nav a.l{white-space:nowrap}@media(max-width:1080px){#nav a.l{display:none}#nav .in{gap:10px}}
-@media(max-width:480px){.brand{font-size:17px}.brand svg{width:34px;height:34px}#nav .b{padding:6px 14px;font-size:15px}#nav .xs{display:none}#nav .sm{display:inline}}@media(max-width:400px){#snd{display:none}}
+@media(max-width:480px){.brand{font-size:17px}.brand svg{width:34px;height:34px}#nav .b{padding:6px 14px;font-size:15px}#nav .xs{display:none}#nav .sm{display:inline}}@media(max-width:430px){#snd{display:none}#nav .in{gap:8px}.brand{font-size:16px;gap:6px}.brand svg{width:28px;height:28px}#nav .b{padding:6px 12px;font-size:14px}}@media(max-width:374px){.brand span{display:none}.brand svg{width:36px;height:36px}}
+#mb,#mm{display:none}
+@media(max-width:1080px){#mb{display:grid;place-items:center;width:44px;height:44px;flex:none;padding:0;border:1.5px solid rgba(243,231,220,.35);border-radius:50%;background:none;color:inherit;cursor:pointer}#mb .x,#mb[aria-expanded=true] .o{display:none}#mb[aria-expanded=true] .x{display:inline}
+#mm.on{display:block;position:absolute;top:68px;right:0;left:0;max-height:calc(100vh - 68px);max-height:calc(100dvh - 68px);overflow:auto;background:#1c1218;border-top:1px solid rgba(243,231,220,.14);padding:8px 24px 20px;box-shadow:0 24px 40px rgba(0,0,0,.45)}
+#mm a{display:block;padding:14px 0;font-weight:600;font-size:18px;color:#f3e7dc;text-decoration:none;border-bottom:1px solid rgba(243,231,220,.1)}#mm a:last-child{border:0}#mm a:hover{color:var(--gold)}}
 </style>
 <header id="nav"><div class="in">
-<a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a>
+<a class="brand" href="#top" aria-label="I want to know you, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a>
 <a class="l" href="#test">Take the test</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a><a class="l" href="/questions/">Free questions</a>
 <button id="snd" aria-pressed="false" aria-label="Candle sound" title="Candle sound"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="w" d="M16 9a4.500 4.500 0 0 1 0 6M18.800 6.500a8 8 0 0 1 0 11"/></svg></button>
 <a class="b" href="#join"><span class="xs">Get early access</span><span class="sm">Early access</span></a>
-</div></header>
+<button id="mb" aria-expanded="false" aria-controls="mm" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div><nav id="mm" aria-label="Menu"><a href="#test">Take the test</a><a href="#play">Draw a card</a><a href="#how">How it works</a><a href="#price">Price</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav></header>
 
 <main id="top">
 <style>
@@ -554,6 +559,7 @@ $('form').onsubmit=async e=>{e.preventDefault();const m=$('jm'),i=$('em');
  catch(x){m.textContent="That didn't go through. Check your connection and try again."}finally{btn.disabled=false}};
 
 // ---- Candle sound, made in the browser ----
+const mt=o=>{$('mm').classList.toggle('on',o);$('mb').setAttribute('aria-expanded',o)};$('mb').onclick=()=>mt($('mb').getAttribute('aria-expanded')!=='true');$('mm').onclick=e=>{if(e.target.closest('a'))mt(false)};document.addEventListener('click',e=>{if(!e.target.closest('#nav'))mt(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mm').classList.contains('on')){mt(false);$('mb').focus()}});
 let au;$('snd').onclick=async()=>{const b=$('snd'),on=b.getAttribute('aria-pressed')!=='true';
  try{if(!au){const c=new (self.AudioContext||webkitAudioContext)(),z=c.createBuffer(1,c.sampleRate*6,c.sampleRate),a=z.getChannelData(0);let l=0;for(let i=0;i<a.length;i++){l=(l+.02*(Math.random()*2-1))/1.02;a[i]=l*1.300}
   for(let k=0;k<46;k++){const s=Math.random()*(a.length-1500)|0,v=.08+Math.random()*.4,q=60+Math.random()*260;for(let i=0;i<1400;i++)a[s+i]+=(Math.random()*2-1)*v*Math.exp(-i/q)}
