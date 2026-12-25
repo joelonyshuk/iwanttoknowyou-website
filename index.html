@@ -3,17 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>I Want to Know You</title>
+<title>I Want to Know You: Question App for Couples</title>
 <meta name="claude:search" content="Website for I Want to Know You, a couples question app for iPhone. A visitor moves a candle through the dark to uncover questions, takes a five-question test on how well they know their partner, draws cards from 13 decks, slides a before-and-after rating that changes two candle flames, sends one question to a partner as a link or Story image, and sees how the app works and what it costs. Dark aubergine and plum night scenes that turn to a cream dawn. Also: landing page, couples question game, conversation cards.">
-<meta name="description" content="There's always more to know about the one you love. A couples question app for iPhone, coming February 2027.">
+<meta name="description" content="A question app for couples who want to really talk. Draw a card, answer out loud and go one level deeper. One phone, two people. iPhone, February 2027.">
 <link rel="canonical" href="https://iwanttoknowyou.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iwanttoknowyou.com/">
+<meta property="og:site_name" content="I Want to Know You">
 <meta property="og:title" content="I Want to Know You">
 <meta property="og:description" content="You only think you know them. Draw a card and find out.">
 <meta property="og:image" content="https://iwanttoknowyou.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1218">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://iwanttoknowyou.com/#org", "name": "I Want to Know You", "url": "https://iwanttoknowyou.com/", "logo": "https://iwanttoknowyou.com/icon.png", "sameAs": ["https://www.linkedin.com/company/i-want-to-know-you"]}, {"@type": "WebSite", "name": "I Want to Know You", "url": "https://iwanttoknowyou.com/", "publisher": {"@id": "https://iwanttoknowyou.com/#org"}}, {"@type": "MobileApplication", "name": "I Want to Know You", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "description": "A question app for couples. Two people share one phone, draw a card, answer out loud and can go one level deeper on every card. Planned for the App Store in February 2027.", "url": "https://iwanttoknowyou.com/about/", "publisher": {"@id": "https://iwanttoknowyou.com/#org"}, "contentRating": "18+"}]}</script>
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap">
@@ -51,12 +53,12 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 #snd[aria-pressed=false] .w{display:none}
 #nav .b{min-height:44px;padding:6px 20px;font-size:16px;white-space:nowrap}
 #nav .sm{display:none}
-@media(max-width:860px){#nav a.l{display:none}#nav .in{gap:10px}}
+#nav a.l{white-space:nowrap}@media(max-width:1080px){#nav a.l{display:none}#nav .in{gap:10px}}
 @media(max-width:480px){.brand{font-size:17px}.brand svg{width:34px;height:34px}#nav .b{padding:6px 14px;font-size:15px}#nav .xs{display:none}#nav .sm{display:inline}}@media(max-width:400px){#snd{display:none}}
 </style>
 <header id="nav"><div class="in">
 <a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a>
-<a class="l" href="#test">Take the test</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a>
+<a class="l" href="#test">Take the test</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a><a class="l" href="/questions/">Free questions</a>
 <button id="snd" aria-pressed="false" aria-label="Candle sound" title="Candle sound"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.500 9.500z"/><path class="w" d="M16 9a4.500 4.500 0 0 1 0 6M18.800 6.500a8 8 0 0 1 0 11"/></svg></button>
 <a class="b" href="#join"><span class="xs">Get early access</span><span class="sm">Early access</span></a>
 </div></header>
@@ -137,6 +139,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 <div class="acts"><button class="b" id="deeper">Go deeper</button><button class="b g" id="send">Send this to the one you love</button></div></div>
 <div class="face r" aria-hidden="true"><svg><use href="#mark"/></svg></div></div></div>
 <div id="under"><button class="b g" id="next">Next card</button></div>
+<p style="text-align:center;margin-top:22px"><a href="/questions/" style="display:inline-block;padding:10px 0;text-underline-offset:4px">See our free lists of questions for couples</a></p>
 </div></section>
 
 <style>
@@ -192,10 +195,10 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 <article class="st"><h3>Keep the night.</h3><p>End with a photo strip of the two of you. Add a line you want to remember, share it if you like, and find it waiting next time.</p></article>
 </div>
 <div class="ph-w"><div class="ph" role="img" aria-label="The app: a question card, its deeper question, the results of a sample night, and a photo strip"><div class="sc" id="sc">
-<div class="v shot on"><img src="card.png" width="860" height="1868" alt=""></div>
-<div class="v shot"><img src="deeper.png" width="860" height="1868" alt=""></div>
-<div class="v shot"><img src="results.png" width="860" height="1868" alt=""><b style="top:61.2cqw">You talked for 17 minutes</b><span style="top:87.35cqw">That's what 17 minutes of real talk can do.</span></div>
-<div class="v" style="gap:14px"><div class="strip"><img src="strip.jpg" width="600" height="1473" alt=""><span class="sf">I want to know <i>you</i></span></div><p class="sf" style="font-size:22px;line-height:1.15;text-align:center">Tonight, kept.</p><div class="bt" style="margin-top:auto">Share tonight's strip</div></div>
+<div class="v shot on"><img src="card.webp" width="860" height="1868" loading="lazy" alt="The app showing a question card: How do you think kindness and honesty fit together?"></div>
+<div class="v shot"><img src="deeper.webp" width="860" height="1868" loading="lazy" alt="The same card after tapping Go deeper, with a second question"></div>
+<div class="v shot"><img src="results.webp" width="860" height="1868" loading="lazy" alt="The results screen: 18% more known"><b style="top:61.2cqw">You talked for 17 minutes</b><span style="top:87.35cqw">That's what 17 minutes of real talk can do.</span></div>
+<div class="v" style="gap:14px"><div class="strip"><img src="strip.webp" width="600" height="1473" loading="lazy" alt="A photo strip of a couple, saved at the end of the night"><span class="sf">I want to know <i>you</i></span></div><p class="sf" style="font-size:22px;line-height:1.15;text-align:center">Tonight, kept.</p><div class="bt" style="margin-top:auto">Share tonight's strip</div></div>
 </div></div></div>
 </div>
 <p class="smp" style="padding-bottom:40px">The photos are of the couple this app was made for. The names, Ben and Katie, and the times and scores are examples.</p>
@@ -256,7 +259,7 @@ footer{background:#1c1218;padding:30px 0 40px;color:var(--soft);font-size:15px}f
 <p id="jm" role="status"></p>
 </div></section>
 </main>
-<footer><div class="in"><a class="brand" href="#top" style="color:var(--text)"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a><span>For couples 18 and over. Not therapy or medical advice.</span><a href="privacy/index.html">Privacy Policy</a><a href="terms/index.html">Terms of Use</a><button id="pv">Website privacy</button><span>© 2026 I Want to Know You</span></div></footer>
+<footer><div class="in"><a class="brand" href="#top" style="color:var(--text)"><svg aria-hidden="true"><use href="#mark"/></svg><span>I want to know <i>you</i></span></a><span>For couples 18 and over. Not therapy or medical advice.</span><a href="/questions/">Questions for couples</a><a href="/blog/">Blog</a><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><button id="pv">Website privacy</button><span>© 2026 I Want to Know You</span></div></footer>
 
 <style>
 dialog{border:0;padding:0;color:var(--text);max-width:none;max-height:none}
