@@ -63,7 +63,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 <a class="l" href="#test">Take the test</a><a class="l" href="#play">Draw a card</a><a class="l" href="#how">How it works</a><a class="l" href="#price">Price</a><a class="l" href="/questions/">Free questions</a>
 <a class="b" href="#join"><span class="xs">Get early access</span><span class="sm">Early access</span></a>
 <button id="mb" aria-expanded="false" aria-controls="mm" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="o" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6L6 18"/></svg></button>
-</div><nav id="mm" aria-label="Menu"><a href="#test">Take the test</a><a href="#play">Draw a card</a><a href="#how">How it works</a><a href="#price">Price</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav></header>
+</div><nav id="mm" aria-label="Menu"><a href="#test">Take the test</a><a href="#play">Draw a card</a><a href="#give">Suggest a question</a><a href="#how">How it works</a><a href="#price">Price</a><a href="/questions/">Free questions</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav></header>
 
 <main id="top">
 <style>
@@ -142,6 +142,39 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}a{color:inherit}
 <div class="face r" aria-hidden="true"><svg><use href="#mark"/></svg></div></div></div>
 <div id="under"><button class="b g" id="next">Next card</button></div>
 <p style="text-align:center;margin-top:22px"><a href="/questions/" style="display:inline-block;padding:10px 0;text-underline-offset:4px">See our free lists of questions for couples</a></p>
+</div></section>
+
+<style>
+#give{background:var(--plum);padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,120px);overflow-x:clip}
+#give .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(32px,6vw,96px);align-items:start;justify-content:space-between}
+#give .t{display:grid;gap:18px;padding-top:clamp(0px,5vw,72px)}#give .lead,#give .fine{color:#e3cfc8}#give .fine{font-size:16px;max-width:36em}
+#gf{display:grid;gap:18px}
+#gc{position:relative;background:#33335e;border-radius:30px;padding:26px 26px 22px;display:grid;gap:12px;box-shadow:0 30px 60px -24px rgba(20,8,14,.7);transform:rotate(-1.5deg);transition:transform .3s}#gc:focus-within{transform:none}
+#gc label{font-weight:600;font-size:16px;opacity:.9}
+#gc textarea{display:block;width:100%;margin-top:8px;padding:0;border:0;outline:0;background:none;resize:none;color:var(--text);font-family:var(--serif);font-size:30px;line-height:1.18;opacity:1;overflow:auto}
+#gc #gd{font-size:22px;color:#ffe0ae}#gc textarea::placeholder{color:rgba(243,231,220,.62)}#gc #gd::placeholder{color:rgba(255,224,174,.68)}
+#gc .d{border-top:1.5px solid rgba(242,179,94,.5);padding-top:14px}
+#gc:focus-within{outline:2px solid var(--gold);outline-offset:4px}
+#gs{font-size:16px;min-height:1.5em;overflow-wrap:anywhere;color:#e6dcef}
+#gf .ck{position:relative;display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45;color:#eadbd4;cursor:pointer}#gf .ck input{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--gold)}
+#gn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}#gn[hidden]{display:none}#gn label{font-weight:600;font-size:16px}#gf .em{font-weight:600;font-size:16px}#gf .em span{display:block;margin-top:8px;font-weight:400;line-height:1.45;color:#e3cfc8}
+#gn input,#gf .em input{display:block;width:100%;min-height:50px;margin-top:6px;border-radius:16px;border:1.5px solid rgba(243,231,220,.4);background:var(--night);color:var(--text);padding:0 16px;font-size:17px}
+#gm{color:#ffe0ae;min-height:1.5em}#gm:empty{display:none}
+#gy{display:grid;gap:16px;justify-items:start}#gy[hidden],#gf[hidden]{display:none}#gy h3{font-size:34px}
+@media(max-width:860px){#give .in{grid-template-columns:minmax(0,1fr);gap:28px}#gc{transform:none}#give .t{padding-top:0}}
+</style>
+<section id="give"><div class="in">
+<div class="t"><h2>What question should every couple ask?</h2><p class="lead">Write yours on the card. We read every one, and the best become cards in the app for other couples to draw.</p><p class="fine">You can have your first name and town on the card, or keep it anonymous.</p></div>
+<div><form id="gf" novalidate>
+<div id="gc"><label for="gq">Your question<textarea id="gq" name="question" rows="4" maxlength="160" placeholder="What do you wish I asked you more often?" required></textarea></label>
+<label class="d" for="gd">Go deeper (optional)<textarea id="gd" name="deeper" rows="2" maxlength="160" placeholder="What would you say?"></textarea></label><p id="gs" aria-live="off"></p></div>
+<label class="ck"><input type="checkbox" id="gk"><span>Put my name on it if you use it</span></label>
+<div id="gn" hidden><label>First name<input id="g1" maxlength="24" autocomplete="given-name"></label><label>Town or city<input id="g2" maxlength="40" autocomplete="address-level2"></label></div>
+<label class="em" for="g3">Your email<input id="g3" name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" aria-describedby="g4" required><span id="g4">We'll tell you if your question becomes a card, and send you news about the app. Unsubscribe any time. Your email is never shown.</span></label>
+<label class="ck"><input type="checkbox" id="ga" required><span>I'm 18 or older, I wrote this myself, and I agree to the <a href="/terms/">Terms of Use</a>, so you can use it in the app and to promote it.</span></label>
+<input id="gw" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
+<button class="b">Send my question</button><p id="gm" role="status"></p></form>
+<div id="gy" hidden><h3 tabindex="-1" id="gt">Thank you. We've got it.</h3><p class="lead">We'll read it soon. If it becomes a card, we'll email you, and couples you've never met will be asking each other your question.</p><button class="b g" id="gr">Write another</button></div></div>
 </div></section>
 
 <style>
@@ -280,7 +313,7 @@ dialog::backdrop{background:rgba(16,9,13,.82)}
 <dialog class="dlg" id="sd" aria-labelledby="sdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="sdh">Ask the one you love</h3><p class="pq" id="sq"></p>
 <label for="nm">Your first name (optional)<input id="nm" maxlength="16" autocomplete="given-name"></label><p id="sp" style="color:var(--soft)"></p>
 <button class="b" id="sg">Send it</button><button class="b g" id="ss">Save as a Story image</button><button class="b g" id="se">See what they'll see</button><p id="sm" role="status"></p></div></dialog>
-<dialog class="dlg" id="pd" aria-labelledby="pdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="pdh">Privacy on this site</h3><p>This page sets no cookies and has no ad trackers. Its fonts load from Google Fonts. Your test answers and the cards you draw stay in your browser and are gone when you close it.</p><p>If you send a question, your first name travels inside the link itself. We don't receive it, but anyone who has the link can read it.</p><p>If you give us your email for early access, we save it in a private Google Sheet with the date and the site you came from. We use it only to tell you about the launch, and we'll delete it if you ask. This covers the website only. The app has its own <a href="privacy/index.html">Privacy Policy</a>.</p></div></dialog>
+<dialog class="dlg" id="pd" aria-labelledby="pdh"><div><button class="x" data-close aria-label="Close">×</button><h3 id="pdh">Privacy on this site</h3><p>This page sets no cookies and has no ad trackers. Its fonts load from Google Fonts. Your test answers and the cards you draw stay in your browser and are gone when you close it.</p><p>If you send a question, your first name travels inside the link itself. We don't receive it, but anyone who has the link can read it.</p><p>If you give us your email for early access, we save it in a private Google Sheet with the date and the site you came from. We use it only to tell you about the launch, and we'll delete it if you ask. If you suggest a question, we save it in the same Google Sheet with your email, and your first name and town if you add them. We add your email to our mailing list, so we can tell you if we use your question and send you news about the app. You can unsubscribe any time. If we use it and you asked for credit, your first name and town appear with the card. Your email is never shown. This covers the website only. The app has its own <a href="privacy/index.html">Privacy Policy</a>.</p></div></dialog>
 <dialog id="ask" aria-labelledby="ah"><button class="x" data-close aria-label="Close">×</button><div class="aw"><h2 id="ah"></h2>
 <button id="ac" aria-label="Turn the card over"><span class="i"><span class="face f"><span class="dn" id="ad"></span><span class="sf" id="aq"></span><span class="sf" id="a2" style="color:#ffe0ae;border-top:1.5px solid rgba(242,179,94,.5);padding-top:14px" hidden></span></span><span class="face r"><svg aria-hidden="true"><use href="#mark"/></svg></span></span></button>
 <p id="at" style="color:#e3d2c7;max-width:26em" aria-live="polite">They picked one question for you. Turn it over.</p>
@@ -554,6 +587,22 @@ $('form').onsubmit=async e=>{e.preventDefault();const m=$('jm'),i=$('em');
   const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams({email:i.value.trim(),website:$('ws').value,source:from||'direct'})}),j=await r.json();
   if(j.ok){e.target.reset();feed();m.textContent="You're on the list. We'll write when it's time."}else m.textContent=j.error==='email'?'That email address doesn\'t look right. Check it and try again.':"We couldn't save that just now. Please try again later."}
  catch(x){m.textContent="That didn't go through. Check your connection and try again."}finally{btn.disabled=false}};
+
+// ---- Suggest a question ----
+const CARDS_ON=true;
+const sig=()=>{const n=$('g1').value.trim(),p=$('g2').value.trim();$('gs').textContent=$('gk').checked&&n?'Written by '+n+(p?', '+p:''):$('gk').checked?'Written by you':'Written by someone in love'};sig();
+$('gk').onchange=()=>{$('gn').hidden=!$('gk').checked;sig()};['g1','g2'].forEach(i=>$(i).addEventListener('input',sig));
+$('gf').onsubmit=async e=>{e.preventDefault();const m=$('gm'),q=$('gq'),k=$('gk').checked,no=(t,f)=>{m.textContent=t;f.focus()};
+ if(q.value.trim().length<8)return no('Write your question on the card first.',q);
+ if(k&&!$('g1').value.trim())return no('Add your first name, or untick the box to stay anonymous.',$('g1'));
+ if(!$('g3').value.trim()||!$('g3').checkValidity())return no('Enter an email address like you@example.com, so we can tell you if we use it.',$('g3'));
+ if(!$('ga').checked)return no('Please tick the last box so we can use your question.',$('ga'));
+ if(self.claude?.use||!CARDS_ON){m.textContent='This is a preview, so your question was not saved.';return}
+ const b=e.target.querySelector('button');b.disabled=true;m.textContent='Sending…';
+ try{const r=await fetch(FORM_ENDPOINT,{method:'POST',body:new URLSearchParams({type:'card',question:q.value.trim(),deeper:$('gd').value.trim(),credit:k?'yes':'no',name:k?$('g1').value.trim():'',place:k?$('g2').value.trim():'',email:$('g3').value.trim(),agreed:'yes',website:$('gw').value})}),j=await r.json();
+  if(j.ok&&j.type==='card'){m.textContent='';e.target.reset();$('gn').hidden=true;sig();$('gf').hidden=true;$('gy').hidden=false;$('gt').focus()}else m.textContent="We couldn't save that just now. Your question is still here, so please try again later."}
+ catch(x){m.textContent="That didn't go through. Your question is still here. Check your connection and try again."}finally{b.disabled=false}};
+$('gr').onclick=()=>{$('gy').hidden=true;$('gf').hidden=false;$('gq').focus()};
 
 const mt=o=>{$('mm').classList.toggle('on',o);$('mb').setAttribute('aria-expanded',o)};$('mb').onclick=()=>mt($('mb').getAttribute('aria-expanded')!=='true');$('mm').onclick=e=>{if(e.target.closest('a'))mt(false)};document.addEventListener('click',e=>{if(!e.target.closest('#nav'))mt(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('mm').classList.contains('on')){mt(false);$('mb').focus()}});
 }
